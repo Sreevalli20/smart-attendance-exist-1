@@ -1,0 +1,58 @@
+# --------------------
+# Python
+# --------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.so
+
+# Environment
+venv/
+.env/
+.venv/
+
+# Virtualenv Windows extra
+Scripts/
+Lib/
+
+# --------------------
+# VSCode
+# --------------------
+.vscode/
+*.code-workspace
+
+# --------------------
+# Data + ML artifacts
+# --------------------
+data/
+evidence/
+heatmaps/
+logs/
+models/
+model/
+registered/
+
+# Model weights
+*.h5
+*.pt
+*.pth
+*.onnx
+*.tflite
+
+# --------------------
+# Cache & temp
+# --------------------
+*.log
+*.tmp
+*.temp
+*.cache/
+.ipynb_checkpoints/
+
+# --------------------
+# OS files
+# --------------------
+.DS_Store
+Thumbs.db
+desktop.ini
